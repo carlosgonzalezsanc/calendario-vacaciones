@@ -4,7 +4,7 @@ Web para planificar las vacaciones según el III Convenio colectivo de empresas 
 
 **Abrir la web:** https://carlosgonzalezsanc.github.io/calendario-vacaciones/
 
-- Elige tu localidad: Madrid, Toledo, Almería, Burgos, Vigo o Las Palmas de Gran Canaria. Verás los festivos nacionales, autonómicos, locales y de convenio.
+- Elige tu localidad (las 50 capitales de provincia y Vigo; Madrid por defecto). Verás los festivos nacionales, autonómicos, locales y de convenio.
 - Marca los días sobre el calendario con un pincel: vacaciones por bloques, remanente de vacaciones, asuntos propios, no imputables, bajas, permisos por convenio y Día de San Isidro.
 - La web comprueba las reglas: inicio de bloque, separación entre bloques de 5 días, cupos… Además, no deja que dos marcas se pisen.
 

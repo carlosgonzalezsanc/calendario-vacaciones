@@ -19,7 +19,13 @@ export const ANIOS = Object.keys(FESTIVOS)
   .map(Number)
   .sort((a, b) => a - b);
 
-export const LOCALIDADES: Localidad[] = localidadesJson as Localidad[];
+/** Ordenadas alfabéticamente en español (Á junto a A, etc.), sea cual sea el orden del JSON. */
+export const LOCALIDADES: Localidad[] = [...(localidadesJson as Localidad[])].sort((a, b) =>
+  a.nombre.localeCompare(b.nombre, 'es'),
+);
+
+/** Localidad que se muestra a quien entra por primera vez. */
+export const LOCALIDAD_POR_DEFECTO = 'madrid';
 
 /** Calendario escolar por comunidad autónoma (de momento solo MD). */
 export const ESCOLAR: Record<string, CalendarioEscolar> = Object.fromEntries(
@@ -27,5 +33,9 @@ export const ESCOLAR: Record<string, CalendarioEscolar> = Object.fromEntries(
 );
 
 export function localidadPorId(id: string): Localidad {
-  return LOCALIDADES.find((l) => l.id === id) ?? LOCALIDADES[0];
+  return (
+    LOCALIDADES.find((l) => l.id === id) ??
+    LOCALIDADES.find((l) => l.id === LOCALIDAD_POR_DEFECTO) ??
+    LOCALIDADES[0]
+  );
 }

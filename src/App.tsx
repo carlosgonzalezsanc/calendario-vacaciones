@@ -1,9 +1,16 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ANIOS, ESCOLAR, FESTIVOS, LOCALIDADES, localidadPorId } from './datos';
+import { ANIOS, ESCOLAR, FESTIVOS, LOCALIDAD_POR_DEFECTO, LOCALIDADES, localidadPorId } from './datos';
 import { calcularBloques, cambiarModalidad } from './domain/bloques';
 import { diasGenerados, marcasPorDia } from './domain/calculos';
 import { formatoCorto, periodoAnio, type ISODate } from './domain/fechas';
-import { festivosDe, mapaFestivos, NOMBRE_AMBITO, semanaFiestaLocal, type MapaFestivos } from './domain/festivos';
+import {
+  avisoDatosLocales,
+  festivosDe,
+  mapaFestivos,
+  NOMBRE_AMBITO,
+  semanaFiestaLocal,
+  type MapaFestivos,
+} from './domain/festivos';
 import { aplicarPincel, comprobarCambio, crearPlanVacio, type Pincel } from './domain/pincel';
 import { avisoSanIsidro, estadoSanIsidro } from './domain/sanIsidro';
 import type { PlanAnio, TipoPermiso } from './domain/tipos';
@@ -31,7 +38,7 @@ function anioPorDefecto(): number {
 
 export default function App() {
   const [datos, setDatos] = useState<DatosUsuario>(
-    () => repo.load() ?? datosIniciales(LOCALIDADES[0].id, anioPorDefecto()),
+    () => repo.load() ?? datosIniciales(LOCALIDAD_POR_DEFECTO, anioPorDefecto()),
   );
   const [pincel, setPincel] = useState<Pincel>('vacaciones');
   const [tipoPermiso, setTipoPermiso] = useState<TipoPermiso>('otro');
@@ -157,6 +164,7 @@ export default function App() {
   };
 
   const pendientes = listaFestivos.filter((f) => f.verificar).length;
+  const avisoDatos = avisoDatosLocales(localidad, anio, FESTIVOS);
 
   return (
     <div className="app">
@@ -216,6 +224,11 @@ export default function App() {
         <p className="banner verificar" role="note">
           ⚠ {pendientes} festivo(s) de {localidad.nombre} están <strong>pendientes de verificar</strong> con su
           boletín oficial (marcados con «?» en el calendario).
+        </p>
+      )}
+      {avisoDatos && (
+        <p className="banner verificar" role="note">
+          ⚠ {avisoDatos}
         </p>
       )}
       {avisoLocalidad && (

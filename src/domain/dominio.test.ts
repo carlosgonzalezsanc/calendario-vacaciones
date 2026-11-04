@@ -17,19 +17,42 @@ const opciones = { tipoPermiso: 'otro' as const };
 const ctx = { anio: ANIO, festivos: madrid };
 
 describe('festivosDe', () => {
-  const esperados: Record<string, number> = {
-    madrid: 18,
-    toledo: 18,
-    almeria: 18,
-    burgos: 18,
-    vigo: 18,
-    'las-palmas-gc': 19,
-  };
+  // 9 nacionales + 2 de convenio + 3 autonómicos + 2 locales + 1/1 y 6/1 de 2028 = 18.
+  // Canarias tiene 2 autonómicos + 1 insular. Sin festivos locales confirmados: Tarragona (0) y Albacete (1).
+  const distintos: Record<string, number> = { tarragona: 16, albacete: 17 };
 
   it.each(LOCALIDADES.map((l) => l.id))('%s: número total de festivos y sin duplicados', (id) => {
     const lista = festivosDe(localidadPorId(id), ANIO, FESTIVOS);
-    expect(lista).toHaveLength(esperados[id]);
+    expect(lista).toHaveLength(distintos[id] ?? 18);
     expect(new Set(lista.map((f) => f.fecha)).size).toBe(lista.length);
+  });
+
+  it('están las 50 capitales de provincia (más Vigo), en orden alfabético', () => {
+    expect(LOCALIDADES).toHaveLength(51);
+    const nombres = LOCALIDADES.map((l) => l.nombre);
+    expect([...nombres].sort((a, b) => a.localeCompare(b, 'es'))).toEqual(nombres);
+    expect(nombres[0]).toBe('A Coruña');
+    expect(nombres.indexOf('Ávila')).toBe(nombres.indexOf('Almería') + 1);
+  });
+
+  it('Madrid es la localidad por defecto', () => {
+    expect(localidadPorId('no-existe').id).toBe('madrid');
+  });
+
+  it('cada comunidad tiene 12 festivos regionales (Canarias: 11 + el insular)', () => {
+    for (const l of LOCALIDADES) {
+      const lista = festivosDe(l, ANIO, FESTIVOS).filter((f) =>
+        ['nacional', 'autonomico', 'insular'].includes(f.ambito) && f.fecha.startsWith('2027'),
+      );
+      expect(lista, l.id).toHaveLength(12);
+    }
+  });
+
+  it('las localidades sin festivos locales confirmados muestran un aviso', () => {
+    for (const l of LOCALIDADES) {
+      const local = FESTIVOS[ANIO].local[l.id];
+      if (local.dias.length < 2) expect(local.aviso, l.id).toBeTruthy();
+    }
   });
 
   it('cada localidad de los datos de festivos coincide con su comunidad', () => {
@@ -52,8 +75,11 @@ describe('festivosDe', () => {
     }
   });
 
-  it('Las Palmas incluye el festivo insular de Gran Canaria', () => {
+  it('Canarias: festivo insular de cada isla; el Día de Canarias (domingo) no es festivo laboral', () => {
     expect(festivosMap('las-palmas-gc').get('2027-09-08')?.ambito).toBe('insular');
+    expect(festivosMap('santa-cruz-de-tenerife').get('2027-02-02')?.ambito).toBe('insular');
+    expect(festivosMap('santa-cruz-de-tenerife').has('2027-09-08')).toBe(false);
+    expect(festivosMap('las-palmas-gc').has('2027-05-30')).toBe(false);
     expect(madrid.has('2027-09-08')).toBe(false);
   });
 
@@ -93,9 +119,12 @@ describe('días generados (remanente de vacaciones)', () => {
     expect(g.total).toBe(2);
   });
 
-  it('un festivo en domingo cuenta una sola vez (Día de Canarias 2027)', () => {
+  it('un festivo en domingo cuenta una sola vez', () => {
+    // Ningún festivo laboral de 2027 cae en domingo: se simula uno el 30/5.
+    const conDomingo = new Map(madrid);
+    conDomingo.set('2027-05-30', { fecha: '2027-05-30', nombre: 'Prueba', ambito: 'autonomico', verificar: false });
     const plan = { ...crearPlanVacio('20+10'), bloques: [null, '2027-05-24'] };
-    const g = diasGenerados(calcularBloques(plan), festivosMap('las-palmas-gc'));
+    const g = diasGenerados(calcularBloques(plan), conDomingo);
     expect(g.total).toBe(1); // solo el 30/5: festivo y domingo a la vez
   });
 

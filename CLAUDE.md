@@ -17,16 +17,9 @@ Construir una web que sustituya al Excel. En ella, cada persona:
 
 ### 2.1 Selector de localidad y año
 
-Las localidades de la v1 son:
-
-| Localidad | Comunidad autónoma | Isla |
-|---|---|---|
-| Madrid | Comunidad de Madrid | — |
-| Toledo | Castilla-La Mancha | — |
-| Almería | Andalucía | — |
-| Burgos | Castilla y León | — |
-| Vigo | Galicia | — |
-| Las Palmas de Gran Canaria | Canarias | Gran Canaria |
+Localidades: las **50 capitales de provincia** más **Vigo** (que ya estaba en la primera versión), en `data/localidades.json` con su provincia, comunidad e isla (Canarias, Baleares).
+- El selector las ordena alfabéticamente en español (`localeCompare('es')`).
+- **Madrid** es la localidad por defecto (`LOCALIDAD_POR_DEFECTO` en `src/datos.ts`).
 
 - El selector está siempre visible en la cabecera.
 - Al cambiar de localidad se recalculan los festivos y las validaciones. Los días que ha marcado el usuario se conservan.
@@ -100,16 +93,15 @@ Los datos viven en `data/festivos/2027.json` (ver el fichero). Estado de verific
 
 | Dato | Estado | Fuente consultada |
 |---|---|---|
-| Nacionales y autonómicos MD, CM, AN, CN | ✅ | Decretos y resolución del BOE (vía laboral-social.com e INAP) |
-| Autonómicos CL y GA | ⚠️ | Prensa y agregadores; falta el decreto oficial |
+| Nacionales y autonómicos de las 17 comunidades (con insulares de Canarias) | ✅ | Resolución de 8/10/2026, BOE-A-2026-21254 (BOE 13/10/2026). En Canarias, el 30 de mayo cae en domingo y no es festivo laboral |
 | 24 y 31 de diciembre | ✅ | Art. 88 de la prórroga del CEV |
-| Madrid local | ⚠️ | Ayuntamiento (Pleno 29/09/2026); falta el BOCM |
-| Toledo local | ⚠️ | CMM y ENCLM (Junta de Gobierno Local) |
-| Almería local | ⚠️ | COPE (Pleno municipal) |
-| Burgos local | ⚠️ | Cuenta oficial del Ayuntamiento en X y prensa local |
-| Vigo local | ✅ | DOG de 26/10/2026, según Diario de Pontevedra |
-| Las Palmas de GC local | ⚠️ | Agregadores que citan el BOC (Orden de 7/8/2026) |
+| Locales de 33 localidades | ✅ | Boletín oficial: BOJA, BORM, DOE, BOP de Castilla y León, BOIB, DOG, BOPA, BOB, BOG, BOTHA, BOC (Canarias) y BOR |
+| Locales de 16 localidades | ⚠️ | Acuerdo municipal o prensa, a falta del boletín: Madrid, Toledo, Ciudad Real, Cuenca, Guadalajara, Alicante, Castellón, Valencia, Barcelona, Girona, Lleida, Huesca, Teruel, Zaragoza, Pamplona y Santander |
+| Albacete local | ⚠️ | Solo el 8/9; falta el segundo festivo (aviso en la web) |
+| Tarragona local | ⚠️ | Sin publicar; no se muestra ninguno (aviso en la web) |
 | 1 y 6 de enero de 2028 | ⚠️ | El calendario de 2028 aún no está publicado |
+
+La fuente de cada localidad está en el campo `fuente` de `data/festivos/2027.json`. Si una localidad no tiene sus festivos locales completos, se le pone un `aviso`, que la web muestra en la cabecera.
 
 Reglas para estos datos:
 - Antes de desplegar, la web tiene que mostrar el aviso «pendiente de verificar» en los festivos con `verificar: true`.

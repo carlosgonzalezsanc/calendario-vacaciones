@@ -28,52 +28,644 @@
     ]
   },
   "autonomico": {
-    "MD": {"fuente": "Decreto 82/2026 (BOCM 01/10/2026)", "verificar": false, "dias": [
-      {"fecha": "2027-03-19", "nombre": "San José"},
-      {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
-      {"fecha": "2027-08-16", "nombre": "Asunción (traslado)"}]},
-    "CM": {"fuente": "Decreto 34/2026 (DOCM 13/07/2026)", "verificar": false, "dias": [
-      {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
-      {"fecha": "2027-05-27", "nombre": "Corpus Christi"},
-      {"fecha": "2027-05-31", "nombre": "Día de Castilla-La Mancha"}]},
-    "AN": {"fuente": "Decreto 84/2026 (BOJA 05/05/2026)", "verificar": false, "dias": [
-      {"fecha": "2027-03-01", "nombre": "Día de Andalucía (traslado)"},
-      {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
-      {"fecha": "2027-08-16", "nombre": "Asunción (traslado)"}]},
-    "CL": {"fuente": "Decreto JCyL calendario 2027 — falta nº y BOCYL", "verificar": true, "dias": [
-      {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
-      {"fecha": "2027-04-23", "nombre": "Día de Castilla y León"},
-      {"fecha": "2027-08-16", "nombre": "Asunción (traslado)"}]},
-    "GA": {"fuente": "Decreto 68/2026 (DOG) — falta el texto oficial", "verificar": true, "dias": [
-      {"fecha": "2027-03-19", "nombre": "San José"},
-      {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
-      {"fecha": "2027-05-17", "nombre": "Día das Letras Galegas"}]},
-    "CN": {"fuente": "Decreto 115/2026 (BOC 03/07/2026)", "verificar": false, "dias": [
-      {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
-      {"fecha": "2027-05-30", "nombre": "Día de Canarias (cae en domingo)"},
-      {"fecha": "2027-08-16", "nombre": "Asunción (traslado)"}],
-      "insular": {"Gran Canaria": [{"fecha": "2027-09-08", "nombre": "Nuestra Señora del Pino"}]}}
+    "AN": {
+      "fuente": "BOE-A-2026-21254 (BOE 13/10/2026); Decreto 84/2026 (BOJA 05/05/2026)",
+      "verificar": false,
+      "dias": [
+        {"fecha": "2027-03-01", "nombre": "Día de Andalucía (traslado)"},
+        {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
+        {"fecha": "2027-08-16", "nombre": "Asunción (traslado)"}
+      ]
+    },
+    "AR": {
+      "fuente": "BOE-A-2026-21254 (BOE 13/10/2026)",
+      "verificar": false,
+      "dias": [
+        {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
+        {"fecha": "2027-04-23", "nombre": "San Jorge, Día de Aragón"},
+        {"fecha": "2027-08-16", "nombre": "Asunción (traslado)"}
+      ]
+    },
+    "AS": {
+      "fuente": "BOE-A-2026-21254 (BOE 13/10/2026)",
+      "verificar": false,
+      "dias": [
+        {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
+        {"fecha": "2027-08-16", "nombre": "Asunción (traslado)"},
+        {"fecha": "2027-09-08", "nombre": "Día de Asturias"}
+      ]
+    },
+    "CB": {
+      "fuente": "BOE-A-2026-21254 (BOE 13/10/2026)",
+      "verificar": false,
+      "dias": [
+        {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
+        {"fecha": "2027-07-28", "nombre": "Día de las Instituciones de Cantabria"},
+        {"fecha": "2027-09-15", "nombre": "La Bien Aparecida"}
+      ]
+    },
+    "CL": {
+      "fuente": "BOE-A-2026-21254 (BOE 13/10/2026); Decreto 7/2026 (BOCYL 30/03/2026)",
+      "verificar": false,
+      "dias": [
+        {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
+        {"fecha": "2027-04-23", "nombre": "Día de Castilla y León"},
+        {"fecha": "2027-08-16", "nombre": "Asunción (traslado)"}
+      ]
+    },
+    "CM": {
+      "fuente": "BOE-A-2026-21254 (BOE 13/10/2026); Decreto 34/2026 (DOCM 13/07/2026)",
+      "verificar": false,
+      "dias": [
+        {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
+        {"fecha": "2027-05-27", "nombre": "Corpus Christi"},
+        {"fecha": "2027-05-31", "nombre": "Día de Castilla-La Mancha"}
+      ]
+    },
+    "CN": {
+      "fuente": "BOE-A-2026-21254 (BOE 13/10/2026); Decreto 115/2026 (BOC 03/07/2026)",
+      "verificar": false,
+      "dias": [
+        {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
+        {"fecha": "2027-08-16", "nombre": "Asunción (traslado)"}
+      ],
+      "insular": {
+        "El Hierro": [
+          {"fecha": "2027-09-24", "nombre": "Nuestra Señora de los Reyes"}
+        ],
+        "Fuerteventura": [
+          {"fecha": "2027-09-17", "nombre": "Nuestra Señora de la Peña"}
+        ],
+        "Gran Canaria": [
+          {"fecha": "2027-09-08", "nombre": "Nuestra Señora del Pino"}
+        ],
+        "La Gomera": [
+          {"fecha": "2027-10-04", "nombre": "Nuestra Señora de Guadalupe"}
+        ],
+        "La Palma": [
+          {"fecha": "2027-08-05", "nombre": "Nuestra Señora de las Nieves"}
+        ],
+        "Lanzarote y La Graciosa": [
+          {"fecha": "2027-09-15", "nombre": "Nuestra Señora de los Volcanes"}
+        ],
+        "Tenerife": [
+          {"fecha": "2027-02-02", "nombre": "Virgen de la Candelaria"}
+        ]
+      }
+    },
+    "CT": {
+      "fuente": "BOE-A-2026-21254 (BOE 13/10/2026); Orden EMT/52/2026 (DOGC 01/04/2026)",
+      "verificar": false,
+      "dias": [
+        {"fecha": "2027-03-29", "nombre": "Lunes de Pascua"},
+        {"fecha": "2027-06-24", "nombre": "San Juan"},
+        {"fecha": "2027-09-11", "nombre": "Diada Nacional de Catalunya (sábado)"}
+      ]
+    },
+    "EX": {
+      "fuente": "BOE-A-2026-21254 (BOE 13/10/2026)",
+      "verificar": false,
+      "dias": [
+        {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
+        {"fecha": "2027-09-08", "nombre": "Día de Extremadura"},
+        {"fecha": "2027-10-11", "nombre": "Sustitución de la Asunción (15 de agosto)"}
+      ]
+    },
+    "GA": {
+      "fuente": "BOE-A-2026-21254 (BOE 13/10/2026); Decreto 68/2026 (DOG 02/07/2026)",
+      "verificar": false,
+      "dias": [
+        {"fecha": "2027-03-19", "nombre": "San José"},
+        {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
+        {"fecha": "2027-05-17", "nombre": "Día das Letras Galegas"}
+      ]
+    },
+    "IB": {
+      "fuente": "BOE-A-2026-21254 (BOE 13/10/2026)",
+      "verificar": false,
+      "dias": [
+        {"fecha": "2027-03-01", "nombre": "Día de les Illes Balears"},
+        {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
+        {"fecha": "2027-03-29", "nombre": "Lunes de Pascua"}
+      ]
+    },
+    "MC": {
+      "fuente": "BOE-A-2026-21254 (BOE 13/10/2026)",
+      "verificar": false,
+      "dias": [
+        {"fecha": "2027-03-19", "nombre": "San José"},
+        {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
+        {"fecha": "2027-06-09", "nombre": "Día de la Región de Murcia"}
+      ]
+    },
+    "MD": {
+      "fuente": "BOE-A-2026-21254 (BOE 13/10/2026); Decreto 82/2026 (BOCM 01/10/2026)",
+      "verificar": false,
+      "dias": [
+        {"fecha": "2027-03-19", "nombre": "San José"},
+        {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
+        {"fecha": "2027-08-16", "nombre": "Asunción (traslado)"}
+      ]
+    },
+    "NC": {
+      "fuente": "BOE-A-2026-21254 (BOE 13/10/2026)",
+      "verificar": false,
+      "dias": [
+        {"fecha": "2027-03-19", "nombre": "San José"},
+        {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
+        {"fecha": "2027-03-29", "nombre": "Lunes de Pascua"}
+      ]
+    },
+    "PV": {
+      "fuente": "BOE-A-2026-21254 (BOE 13/10/2026); Decreto 90/2026 (BOPV 16/07/2026)",
+      "verificar": false,
+      "dias": [
+        {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
+        {"fecha": "2027-03-29", "nombre": "Lunes de Pascua"},
+        {"fecha": "2027-10-07", "nombre": "Aniversario del primer Gobierno Vasco"}
+      ]
+    },
+    "RI": {
+      "fuente": "BOE-A-2026-21254 (BOE 13/10/2026)",
+      "verificar": false,
+      "dias": [
+        {"fecha": "2027-03-25", "nombre": "Jueves Santo"},
+        {"fecha": "2027-03-29", "nombre": "Lunes de Pascua"},
+        {"fecha": "2027-06-09", "nombre": "Día de La Rioja"}
+      ]
+    },
+    "VC": {
+      "fuente": "BOE-A-2026-21254 (BOE 13/10/2026)",
+      "verificar": false,
+      "dias": [
+        {"fecha": "2027-03-19", "nombre": "San José"},
+        {"fecha": "2027-03-29", "nombre": "Lunes de Pascua"},
+        {"fecha": "2027-10-09", "nombre": "Día de la Comunitat Valenciana (sábado)"}
+      ]
+    }
   },
   "local": {
-    "madrid": {"ccaa": "MD", "verificar": true, "fuente": "Ayuntamiento (Pleno 29/09/2026); falta el BOCM",
+    "a-coruna": {
+      "ccaa": "GA",
+      "verificar": false,
+      "fuente": "DOG 26/10/2026 (Resolución de 15/10/2026)",
+      "dias": [
+        {"fecha": "2027-02-09", "nombre": "Martes de Carnaval"},
+        {"fecha": "2027-06-24", "nombre": "San Juan"}
+      ]
+    },
+    "albacete": {
+      "ccaa": "CM",
+      "verificar": true,
+      "fuente": "El Digital de Albacete 13/10/2026 (solo el 8/9; falta el segundo festivo)",
+      "aviso": "Falta confirmar el segundo festivo local de Albacete de 2027 (otros años ha sido el 24 de junio, San Juan). Solo se muestra el 8 de septiembre.",
+      "dias": [
+        {"fecha": "2027-09-08", "nombre": "Virgen de los Llanos"}
+      ]
+    },
+    "alicante": {
+      "ccaa": "VC",
+      "verificar": true,
+      "fuente": "Pleno 30/07/2026 (Alicante Plaza); pendiente del DOGV",
+      "dias": [
+        {"fecha": "2027-04-08", "nombre": "Santa Faz"},
+        {"fecha": "2027-06-24", "nombre": "San Juan (Hogueras)"}
+      ]
+    },
+    "almeria": {
+      "ccaa": "AN",
+      "verificar": false,
+      "fuente": "BOJA nº 210 de 29/10/2026 (Resolución de 23/10/2026)",
+      "dias": [
+        {"fecha": "2027-06-24", "nombre": "San Juan"},
+        {"fecha": "2027-08-28", "nombre": "Virgen del Mar (sábado)"}
+      ]
+    },
+    "avila": {
+      "ccaa": "CL",
+      "verificar": false,
+      "fuente": "BOP de Ávila nº 129 de 08/07/2026",
+      "dias": [
+        {"fecha": "2027-05-03", "nombre": "San Segundo (traslado del domingo 2)"},
+        {"fecha": "2027-10-15", "nombre": "Santa Teresa de Jesús"}
+      ]
+    },
+    "badajoz": {
+      "ccaa": "EX",
+      "verificar": false,
+      "fuente": "DOE nº 207 de 27/10/2026 (Resolución de 15/10/2026)",
+      "dias": [
+        {"fecha": "2027-02-09", "nombre": "Martes de Carnaval"},
+        {"fecha": "2027-06-24", "nombre": "San Juan"}
+      ]
+    },
+    "barcelona": {
+      "ccaa": "CT",
+      "verificar": true,
+      "fuente": "Ajuntament de Barcelona (calendario de festivos 2027); pendiente del DOGC",
+      "dias": [
+        {"fecha": "2027-05-17", "nombre": "Lunes de Pascua Granada"},
+        {"fecha": "2027-09-24", "nombre": "La Mercè"}
+      ]
+    },
+    "bilbao": {
+      "ccaa": "PV",
+      "verificar": false,
+      "fuente": "BOB nº 181 de 22/09/2026 (Resolución de 12/09/2026)",
+      "dias": [
+        {"fecha": "2027-07-31", "nombre": "San Ignacio de Loyola (sábado)"},
+        {"fecha": "2027-08-27", "nombre": "Viernes de Semana Grande"}
+      ]
+    },
+    "burgos": {
+      "ccaa": "CL",
+      "verificar": false,
+      "fuente": "BOP de Burgos nº 202 de 23/10/2026",
+      "dias": [
+        {"fecha": "2027-06-04", "nombre": "Curpillos"},
+        {"fecha": "2027-06-29", "nombre": "San Pedro y San Pablo"}
+      ]
+    },
+    "caceres": {
+      "ccaa": "EX",
+      "verificar": false,
+      "fuente": "DOE nº 207 de 27/10/2026 (Resolución de 15/10/2026)",
+      "dias": [
+        {"fecha": "2027-04-23", "nombre": "San Jorge"},
+        {"fecha": "2027-05-28", "nombre": "San Fernando (traslado del domingo 30)"}
+      ]
+    },
+    "cadiz": {
+      "ccaa": "AN",
+      "verificar": false,
+      "fuente": "BOJA nº 210 de 29/10/2026 (Resolución de 23/10/2026)",
+      "dias": [
+        {"fecha": "2027-02-08", "nombre": "Lunes de Carnaval"},
+        {"fecha": "2027-10-07", "nombre": "Virgen del Rosario"}
+      ]
+    },
+    "castellon-de-la-plana": {
+      "ccaa": "VC",
+      "verificar": true,
+      "fuente": "Pleno municipal (El Periòdic 16/07/2026); pendiente del DOGV",
+      "dias": [
+        {"fecha": "2027-03-01", "nombre": "Lunes de la Magdalena"},
+        {"fecha": "2027-06-29", "nombre": "San Pedro"}
+      ]
+    },
+    "ciudad-real": {
+      "ccaa": "CM",
+      "verificar": true,
+      "fuente": "Pleno municipal (MiCiudadReal.es 29/07/2026); pendiente del BOP",
+      "dias": [
+        {"fecha": "2027-05-17", "nombre": "Romería de Alarcos"},
+        {"fecha": "2027-07-31", "nombre": "Pandorga (sábado)"}
+      ]
+    },
+    "cordoba": {
+      "ccaa": "AN",
+      "verificar": false,
+      "fuente": "BOJA nº 210 de 29/10/2026 (Resolución de 23/10/2026)",
+      "dias": [
+        {"fecha": "2027-09-08", "nombre": "Virgen de la Fuensanta"},
+        {"fecha": "2027-10-25", "nombre": "San Rafael (traslado del domingo 24)"}
+      ]
+    },
+    "cuenca": {
+      "ccaa": "CM",
+      "verificar": true,
+      "fuente": "Pleno 26/10/2026 (Encienda Cuenca); pendiente del BOP, podría cambiar",
+      "dias": [
+        {"fecha": "2027-06-01", "nombre": "Virgen de la Luz"},
+        {"fecha": "2027-09-21", "nombre": "San Mateo"}
+      ]
+    },
+    "girona": {
+      "ccaa": "CT",
+      "verificar": true,
+      "fuente": "Seu electrònica de l'Ajuntament de Girona (acuerdo del Pleno de 13/07); pendiente del DOGC",
+      "dias": [
+        {"fecha": "2027-07-26", "nombre": "Fiesta local (probable traslado de Sant Jaume)"},
+        {"fecha": "2027-10-29", "nombre": "Sant Narcís"}
+      ]
+    },
+    "granada": {
+      "ccaa": "AN",
+      "verificar": false,
+      "fuente": "BOJA nº 210 de 29/10/2026 (Resolución de 23/10/2026)",
+      "dias": [
+        {"fecha": "2027-05-03", "nombre": "Día de la Cruz"},
+        {"fecha": "2027-05-27", "nombre": "Corpus Christi"}
+      ]
+    },
+    "guadalajara": {
+      "ccaa": "CM",
+      "verificar": true,
+      "fuente": "Ayuntamiento de Guadalajara, Pleno 30/10/2026; pendiente del BOP",
+      "dias": [
+        {"fecha": "2027-09-08", "nombre": "Virgen de la Antigua"},
+        {"fecha": "2027-09-17", "nombre": "Ferias y Fiestas"}
+      ]
+    },
+    "huelva": {
+      "ccaa": "AN",
+      "verificar": false,
+      "fuente": "BOJA nº 210 de 29/10/2026 (Resolución de 23/10/2026)",
+      "dias": [
+        {"fecha": "2027-08-03", "nombre": "Fiestas Colombinas"},
+        {"fecha": "2027-09-08", "nombre": "Virgen de la Cinta"}
+      ]
+    },
+    "huesca": {
+      "ccaa": "AR",
+      "verificar": true,
+      "fuente": "Solo agregadores web (fechas habituales); pendiente del BOA",
+      "aviso": "Los festivos locales de Huesca son las fechas habituales (San Vicente y San Lorenzo): aún no hay acuerdo municipal ni boletín que los confirme.",
+      "dias": [
+        {"fecha": "2027-01-22", "nombre": "San Vicente"},
+        {"fecha": "2027-08-10", "nombre": "San Lorenzo"}
+      ]
+    },
+    "jaen": {
+      "ccaa": "AN",
+      "verificar": false,
+      "fuente": "BOJA nº 210 de 29/10/2026 (Resolución de 23/10/2026)",
+      "dias": [
+        {"fecha": "2027-06-11", "nombre": "Virgen de la Capilla"},
+        {"fecha": "2027-10-18", "nombre": "San Lucas"}
+      ]
+    },
+    "las-palmas-gc": {
+      "ccaa": "CN",
+      "isla": "Gran Canaria",
+      "verificar": false,
+      "fuente": "BOC nº 168 de 21/08/2026 (Orden de 7/08/2026)",
+      "dias": [
+        {"fecha": "2027-02-09", "nombre": "Martes de Carnaval"},
+        {"fecha": "2027-06-24", "nombre": "Fundación de la Ciudad"}
+      ]
+    },
+    "leon": {
+      "ccaa": "CL",
+      "verificar": false,
+      "fuente": "BOP de León nº 144 de 31/07/2026",
+      "dias": [
+        {"fecha": "2027-06-24", "nombre": "San Juan"},
+        {"fecha": "2027-10-05", "nombre": "San Froilán"}
+      ]
+    },
+    "lleida": {
+      "ccaa": "CT",
+      "verificar": true,
+      "fuente": "La Paeria (Ajuntament de Lleida), calendario laboral; pendiente del DOGC",
+      "dias": [
+        {"fecha": "2027-05-11", "nombre": "Sant Anastasi"},
+        {"fecha": "2027-09-29", "nombre": "Sant Miquel"}
+      ]
+    },
+    "logrono": {
+      "ccaa": "RI",
+      "verificar": false,
+      "fuente": "BOR 21/08/2026 (Resolución de 18/08/2026)",
+      "dias": [
+        {"fecha": "2027-06-11", "nombre": "San Bernabé"},
+        {"fecha": "2027-09-21", "nombre": "San Mateo"}
+      ]
+    },
+    "lugo": {
+      "ccaa": "GA",
+      "verificar": false,
+      "fuente": "DOG 26/10/2026 (Resolución de 15/10/2026)",
+      "dias": [
+        {"fecha": "2027-02-09", "nombre": "Martes de Carnaval"},
+        {"fecha": "2027-10-05", "nombre": "San Froilán"}
+      ]
+    },
+    "madrid": {
+      "ccaa": "MD",
+      "verificar": true,
+      "fuente": "Ayuntamiento de Madrid, Pleno 29/09/2026; pendiente del BOCM",
       "semanaFiestaLocal": {"inicio": "2027-05-10", "fin": "2027-05-14", "nombre": "semana de San Isidro"},
       "dias": [
-      {"fecha": "2027-05-15", "nombre": "San Isidro (sábado)"},
-      {"fecha": "2027-11-09", "nombre": "Nuestra Señora de la Almudena"}]},
-    "toledo": {"ccaa": "CM", "verificar": true, "fuente": "CMM y ENCLM (Junta de Gobierno Local)", "dias": [
-      {"fecha": "2027-03-19", "nombre": "San José (traslado de San Ildefonso)"},
-      {"fecha": "2027-03-29", "nombre": "Lunes de Pascua"}]},
-    "almeria": {"ccaa": "AN", "verificar": true, "fuente": "COPE (Pleno municipal)", "dias": [
-      {"fecha": "2027-06-24", "nombre": "San Juan"},
-      {"fecha": "2027-08-28", "nombre": "Virgen del Mar (sábado)"}]},
-    "burgos": {"ccaa": "CL", "verificar": true, "fuente": "Cuenta oficial del Ayuntamiento en X y prensa local", "dias": [
-      {"fecha": "2027-06-04", "nombre": "Curpillos"},
-      {"fecha": "2027-06-29", "nombre": "San Pedro y San Pablo"}]},
-    "vigo": {"ccaa": "GA", "verificar": false, "fuente": "DOG 26/10/2026", "dias": [
-      {"fecha": "2027-03-29", "nombre": "Reconquista (traslado)"},
-      {"fecha": "2027-08-16", "nombre": "San Roque"}]},
-    "las-palmas-gc": {"ccaa": "CN", "isla": "Gran Canaria", "verificar": true, "fuente": "Agregadores que citan el BOC (Orden de 7/8/2026)", "dias": [
-      {"fecha": "2027-02-09", "nombre": "Martes de Carnaval"},
-      {"fecha": "2027-06-24", "nombre": "Fundación de la Ciudad"}]}
+        {"fecha": "2027-05-15", "nombre": "San Isidro (sábado)"},
+        {"fecha": "2027-11-09", "nombre": "Nuestra Señora de la Almudena"}
+      ]
+    },
+    "malaga": {
+      "ccaa": "AN",
+      "verificar": false,
+      "fuente": "BOJA nº 210 de 29/10/2026 (Resolución de 23/10/2026)",
+      "dias": [
+        {"fecha": "2027-08-19", "nombre": "Incorporación de Málaga a la Corona de Castilla"},
+        {"fecha": "2027-09-08", "nombre": "Virgen de la Victoria"}
+      ]
+    },
+    "murcia": {
+      "ccaa": "MC",
+      "verificar": false,
+      "fuente": "BORM nº 171 de 27/07/2026 (Resolución de 13/07/2026)",
+      "dias": [
+        {"fecha": "2027-03-30", "nombre": "Bando de la Huerta"},
+        {"fecha": "2027-09-14", "nombre": "Romería de la Virgen de la Fuensanta"}
+      ]
+    },
+    "ourense": {
+      "ccaa": "GA",
+      "verificar": false,
+      "fuente": "DOG 26/10/2026 (Resolución de 15/10/2026)",
+      "dias": [
+        {"fecha": "2027-02-09", "nombre": "Martes de Carnaval"},
+        {"fecha": "2027-11-11", "nombre": "San Martín"}
+      ]
+    },
+    "oviedo": {
+      "ccaa": "AS",
+      "verificar": false,
+      "fuente": "BOPA 10/06/2026 (Resolución de 22/05/2026)",
+      "dias": [
+        {"fecha": "2027-05-18", "nombre": "Martes de Campo"},
+        {"fecha": "2027-09-21", "nombre": "San Mateo"}
+      ]
+    },
+    "palencia": {
+      "ccaa": "CL",
+      "verificar": false,
+      "fuente": "BOP de Palencia nº 83 de 13/07/2026",
+      "dias": [
+        {"fecha": "2027-02-02", "nombre": "Virgen de la Calle"},
+        {"fecha": "2027-09-02", "nombre": "San Antolín"}
+      ]
+    },
+    "palma": {
+      "ccaa": "IB",
+      "isla": "Mallorca",
+      "verificar": false,
+      "fuente": "BOIB núm. 83 de 2/7/2026, anuncio 6638",
+      "dias": [
+        {"fecha": "2027-01-20", "nombre": "San Sebastián"},
+        {"fecha": "2027-06-24", "nombre": "San Juan"}
+      ]
+    },
+    "pamplona": {
+      "ccaa": "NC",
+      "verificar": true,
+      "fuente": "Ayuntamiento de Pamplona (calendario 2027) y Resolución 232/2026 (BON 28/05/2026)",
+      "dias": [
+        {"fecha": "2027-11-29", "nombre": "San Saturnino"},
+        {"fecha": "2027-12-03", "nombre": "San Francisco Javier (fiesta local común a Navarra)"}
+      ]
+    },
+    "pontevedra": {
+      "ccaa": "GA",
+      "verificar": false,
+      "fuente": "DOG 26/10/2026 (Resolución de 15/10/2026)",
+      "dias": [
+        {"fecha": "2027-02-10", "nombre": "Miércoles de Ceniza"},
+        {"fecha": "2027-03-29", "nombre": "San Cibrán"}
+      ]
+    },
+    "salamanca": {
+      "ccaa": "CL",
+      "verificar": false,
+      "fuente": "BOP de Salamanca nº 129 de 08/07/2026",
+      "dias": [
+        {"fecha": "2027-06-12", "nombre": "San Juan de Sahagún (sábado)"},
+        {"fecha": "2027-09-08", "nombre": "Virgen de la Vega"}
+      ]
+    },
+    "san-sebastian": {
+      "ccaa": "PV",
+      "verificar": false,
+      "fuente": "BOG nº 187 de 01/10/2026 (Resolución de 21/09/2026)",
+      "dias": [
+        {"fecha": "2027-01-20", "nombre": "San Sebastián"},
+        {"fecha": "2027-07-31", "nombre": "San Ignacio de Loyola (sábado)"}
+      ]
+    },
+    "santa-cruz-de-tenerife": {
+      "ccaa": "CN",
+      "isla": "Tenerife",
+      "verificar": false,
+      "fuente": "BOC nº 168 de 21/08/2026 (Orden de 7/08/2026)",
+      "dias": [
+        {"fecha": "2027-02-23", "nombre": "Martes de Carnaval"},
+        {"fecha": "2027-05-03", "nombre": "Día de la Cruz"}
+      ]
+    },
+    "santander": {
+      "ccaa": "CB",
+      "verificar": true,
+      "fuente": "Ayuntamiento de Santander (Pleno 30/07/2026); pendiente del BOC",
+      "dias": [
+        {"fecha": "2027-05-17", "nombre": "Virgen del Mar"},
+        {"fecha": "2027-08-30", "nombre": "Santos Mártires"}
+      ]
+    },
+    "segovia": {
+      "ccaa": "CL",
+      "verificar": false,
+      "fuente": "BOP de Segovia nº 80 de 06/07/2026",
+      "dias": [
+        {"fecha": "2027-06-29", "nombre": "San Pedro"},
+        {"fecha": "2027-10-25", "nombre": "San Frutos"}
+      ]
+    },
+    "sevilla": {
+      "ccaa": "AN",
+      "verificar": false,
+      "fuente": "BOJA nº 210 de 29/10/2026 (Resolución de 23/10/2026)",
+      "dias": [
+        {"fecha": "2027-04-14", "nombre": "Miércoles de Feria"},
+        {"fecha": "2027-05-27", "nombre": "Corpus Christi"}
+      ]
+    },
+    "soria": {
+      "ccaa": "CL",
+      "verificar": false,
+      "fuente": "BOP de Soria nº 81 de 15/07/2026",
+      "dias": [
+        {"fecha": "2027-06-24", "nombre": "San Juan"},
+        {"fecha": "2027-10-02", "nombre": "San Saturio (sábado)"}
+      ]
+    },
+    "tarragona": {
+      "ccaa": "CT",
+      "verificar": true,
+      "fuente": "Sin publicar a 04/11/2026",
+      "aviso": "Los festivos locales de Tarragona de 2027 aún no se han publicado (suelen ser Sant Magí, 19/8, y Santa Tecla, 23/9). No se muestran hasta que salgan en el DOGC.",
+      "dias": []
+    },
+    "teruel": {
+      "ccaa": "AR",
+      "verificar": true,
+      "fuente": "Junta de Gobierno Local (Eco de Teruel 19/10/2026); pendiente del BOA",
+      "dias": [
+        {"fecha": "2027-03-30", "nombre": "Martes de Pascua (Sermón de las Tortillas)"},
+        {"fecha": "2027-07-12", "nombre": "Lunes de la Vaquilla"}
+      ]
+    },
+    "toledo": {
+      "ccaa": "CM",
+      "verificar": true,
+      "fuente": "Junta de Gobierno Local 15/07/2026 (CMM, ENCLM); pendiente del BOP",
+      "dias": [
+        {"fecha": "2027-03-19", "nombre": "San José (traslado de San Ildefonso)"},
+        {"fecha": "2027-03-29", "nombre": "Lunes de Pascua"}
+      ]
+    },
+    "valencia": {
+      "ccaa": "VC",
+      "verificar": true,
+      "fuente": "Ayuntamiento de València, Pleno de julio 2026; pendiente del DOGV",
+      "dias": [
+        {"fecha": "2027-01-22", "nombre": "San Vicente Mártir"},
+        {"fecha": "2027-04-05", "nombre": "San Vicente Ferrer"}
+      ]
+    },
+    "valladolid": {
+      "ccaa": "CL",
+      "verificar": false,
+      "fuente": "BOP de Valladolid nº 204 de 23/10/2026",
+      "dias": [
+        {"fecha": "2027-05-13", "nombre": "San Pedro Regalado"},
+        {"fecha": "2027-09-08", "nombre": "Virgen de San Lorenzo"}
+      ]
+    },
+    "vitoria-gasteiz": {
+      "ccaa": "PV",
+      "verificar": false,
+      "fuente": "BOTHA nº 116 de 09/10/2026 (Resolución de 5/10/2026)",
+      "dias": [
+        {"fecha": "2027-04-28", "nombre": "San Prudencio"},
+        {"fecha": "2027-08-05", "nombre": "Virgen Blanca"}
+      ]
+    },
+    "zamora": {
+      "ccaa": "CL",
+      "verificar": false,
+      "fuente": "BOP de Zamora nº 87 de 27/07/2026",
+      "dias": [
+        {"fecha": "2027-05-17", "nombre": "La Hiniesta"},
+        {"fecha": "2027-06-29", "nombre": "San Pedro"}
+      ]
+    },
+    "zaragoza": {
+      "ccaa": "AR",
+      "verificar": true,
+      "fuente": "Ayuntamiento de Zaragoza, Pleno 30/09/2026; pendiente del BOA",
+      "dias": [
+        {"fecha": "2027-01-29", "nombre": "San Valero"},
+        {"fecha": "2027-03-05", "nombre": "Cincomarzada"}
+      ]
+    },
+    "vigo": {
+      "ccaa": "GA",
+      "verificar": false,
+      "fuente": "DOG 26/10/2026 (Resolución de 15/10/2026)",
+      "dias": [
+        {"fecha": "2027-03-29", "nombre": "Reconquista (traslado)"},
+        {"fecha": "2027-08-16", "nombre": "San Roque"}
+      ]
+    }
   }
 }

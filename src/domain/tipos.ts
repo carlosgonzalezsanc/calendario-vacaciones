@@ -32,6 +32,8 @@ export interface DatosFestivosAnio {
       isla?: string;
       verificar?: boolean;
       fuente?: string;
+      /** Aviso visible para la localidad, p. ej. «los festivos locales aún no se han publicado». */
+      aviso?: string;
       /** Semana de fiestas locales (art. 87). Sin ella no se comprueba el derecho al Día de San Isidro. */
       semanaFiestaLocal?: SemanaFiestaLocal;
       dias: DiaFestivoDato[];
@@ -50,6 +52,7 @@ export interface Localidad {
   nombre: string;
   ccaa: string;
   ccaaNombre: string;
+  provincia: string;
   isla?: string;
 }
 

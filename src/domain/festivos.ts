@@ -1,6 +1,15 @@
 import type { AmbitoFestivo, DatosFestivosAnio, Festivo, Localidad, SemanaFiestaLocal } from './tipos';
 import { esFinDeSemana, type ISODate } from './fechas';
 
+/** Aviso sobre los datos locales de la localidad (p. ej. festivos aún sin publicar), o null. */
+export function avisoDatosLocales(
+  localidad: Localidad,
+  anio: number,
+  datos: Record<number, DatosFestivosAnio>,
+): string | null {
+  return datos[anio]?.local[localidad.id]?.aviso ?? null;
+}
+
 /** Semana de fiestas locales de la localidad en ese año (null si no está en los datos). */
 export function semanaFiestaLocal(
   localidad: Localidad,
