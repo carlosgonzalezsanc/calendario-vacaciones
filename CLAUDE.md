@@ -59,7 +59,7 @@ Localidades: las **50 capitales de provincia** más **Vigo** (que ya estaba en l
 3. **Remanente de vacaciones y asuntos propios** (en el Excel eran un único cupo de «días sueltos» = 6 + generados):
    - Asuntos propios: **6** días (art. 102 h).
    - Remanente: tantos días como días generados = días de bloque que caen en domingo + días de bloque que caen en festivo.
-   - ⚠️ La regla de días generados está en el Excel, pero no está en la prórroga (ver §4).
+   - ✅ Los días generados por domingos y festivos existen según el III CEV y se disfrutan «cuando lo permitan las necesidades organizativas» (resumen de UGT, 11/2026). ⚠️ La forma exacta de contarlos sigue saliendo del Excel.
    - **Plazos:** asuntos propios, como las vacaciones, solo dentro del año natural. El **remanente** es lo único que puede cogerse hasta el **31 de enero del año siguiente**.
 4. **Días no imputables, bajas y permisos por convenio**, cada uno con sus fechas.
 5. **Día de San Isidro:** un único día al año que se coge como día libre. Es la jornada completa que da el art. 87 cuando no se disfruta la reducción de 2 h durante 5 días por fiestas locales (ver §4). Sustituye a la «semana reducida» del Excel.
@@ -72,7 +72,7 @@ Localidades: las **50 capitales de provincia** más **Vigo** (que ya estaba en l
 
 - Un bloque no puede empezar en domingo ni en festivo.
 - Entre los dos bloques de 5 días tiene que haber al menos 7 días.
-- ⚠️ El segundo bloque de 5 días tiene que incluir un sábado (versión VN1.2 del Excel).
+- ✅ Al menos uno de los dos bloques de 5 días tiene que incluir un sábado (III CEV según el resumen de UGT, 11/2026). Si solo hay uno puesto y no lo incluye, se avisa de que el otro tendrá que incluirlo. Esto sustituye a la regla del Excel VN1.2, que se lo exigía al segundo.
 - No puede superarse el cupo de asuntos propios (6) ni el de remanente (días generados).
 - Solo hay un Día de San Isidro al año (el pincel no deja coger un segundo).
 - Aviso (no bloquea) si hay 2 o más días de ausencia en la semana de fiestas locales: se pierde el Día de San Isidro.
@@ -109,7 +109,8 @@ Reglas para estos datos:
 
 ## 4. Revisión del convenio (prórroga del III CEV hasta el 31/12/2030)
 
-- **La prórroga no modifica el artículo de vacaciones.** Las reglas de bloques, separaciones, sábado y días generados **no se pueden verificar con este PDF**. 💡 Habría que contrastarlas con el texto del III Convenio 2024–2026 original.
+- **La prórroga no modifica el artículo de vacaciones.** Las reglas de bloques, separaciones, sábado y días generados no se pueden verificar con este PDF.
+- **Resumen de UGT del III CEV (11/2026)** ✅: confirma las modalidades (30, 20+10, 15+15, 10+10+10 y fraccionar uno de los periodos de 10 en dos de 5), la separación mínima de 7 días entre los dos de 5, el sábado en uno de ellos y los días generados por domingos y festivos. Es un resumen sindical, no el texto del convenio: 💡 conviene contrastarlo con el III Convenio 2024–2026 original cuando se tenga.
 
 | Artículo | Qué dice | Impacto en la web |
 |---|---|---|

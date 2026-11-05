@@ -17,7 +17,7 @@ export const META_MARCA: Record<TipoMarca, MetaMarca> = {
   remanente: {
     inicial: 'R',
     nombre: NOMBRE_MARCA.remanente,
-    ayuda: 'Días generados por los domingos y festivos que caen dentro de tus bloques. Arrastrando solo se marcan días laborables.',
+    ayuda: 'Días generados por los domingos y festivos que caen dentro de tus bloques. Se disfrutan cuando lo permitan las necesidades organizativas. Arrastrando solo se marcan días laborables.',
   },
   asuntosPropios: {
     inicial: 'A',

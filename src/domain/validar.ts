@@ -82,17 +82,26 @@ export function validar(plan: PlanAnio, ctx: ContextoValidacion): Incidencia[] {
     }
   }
   if (bloques5.length === 2) {
-    // Changelog VN1.2: «el segundo periodo de 5 días tenga un sábado» (por orden de bloque).
-    const segundo = bloques5[1];
-    if (segundo.inicio && !diasBloque(segundo).some(esSabado)) {
-      out.push({
-        ...err(
+    // III CEV (resumen de UGT, 11/2026): al fraccionar un periodo de 10 en dos de 5, uno de los dos
+    // tiene que incluir un sábado. (El Excel VN1.2 lo exigía al segundo.)
+    const conSabado = con5.filter((b) => diasBloque(b).some(esSabado));
+    const nombres = bloques5.map((b) => b.indice + 1).join(' y ');
+    if (con5.length === 2 && conSabado.length === 0) {
+      out.push(
+        err(
           'BLOQUE_5_SIN_SABADO',
-          `Bloque ${segundo.indice + 1}: el segundo bloque de 5 días tiene que incluir un sábado.`,
-          [segundo.inicio],
+          `Bloques ${nombres}: al menos uno de los dos bloques de 5 días tiene que incluir un sábado.`,
+          con5.map((b) => b.inicio!),
         ),
-        pendienteVerificar: true,
-      });
+      );
+    } else if (con5.length === 1 && conSabado.length === 0) {
+      out.push(
+        aviso(
+          'BLOQUE_5_SIN_SABADO',
+          `Bloque ${con5[0].indice + 1}: no incluye sábado, así que el otro bloque de 5 días tendrá que incluirlo.`,
+          [con5[0].inicio!],
+        ),
+      );
     }
   }
 

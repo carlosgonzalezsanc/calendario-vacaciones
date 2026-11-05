@@ -157,12 +157,18 @@ describe('validaciones', () => {
     expect(codigos(conTercero('2027-07-17'))).not.toContain('SEPARACION_BLOQUES_5');
   });
 
-  it('el segundo bloque de 5 días tiene que incluir un sábado', () => {
-    const plan = (inicio: string) => ({ ...crearPlanVacio('20+5+5'), bloques: [null, '2027-06-07', inicio] });
-    const res = validar(plan('2027-07-19'), { anio: ANIO, festivos: madrid });
-    const inc = res.find((i) => i.codigo === 'BLOQUE_5_SIN_SABADO');
-    expect(inc?.pendienteVerificar).toBe(true);
-    expect(codigos(plan('2027-07-17'))).not.toContain('BLOQUE_5_SIN_SABADO');
+  it('al menos uno de los dos bloques de 5 días tiene que incluir un sábado', () => {
+    const plan = (b2: string | null, b3: string | null) => ({ ...crearPlanVacio('20+5+5'), bloques: [null, b2, b3] });
+    const incidencia = (p: PlanAnio) => validar(p, ctx).find((i) => i.codigo === 'BLOQUE_5_SIN_SABADO');
+    // Los dos de lunes a viernes (7–11/6 y 19–23/7): error.
+    expect(incidencia(plan('2027-06-07', '2027-07-19'))?.nivel).toBe('error');
+    // El segundo con sábado (17–21/7): vale.
+    expect(incidencia(plan('2027-06-07', '2027-07-17'))).toBeUndefined();
+    // El primero con sábado (5–9/6) y el segundo de lunes a viernes: también vale.
+    expect(incidencia(plan('2027-06-05', '2027-07-19'))).toBeUndefined();
+    // Solo uno puesto y sin sábado: aviso de que el otro tendrá que incluirlo.
+    expect(incidencia(plan('2027-06-07', null))?.nivel).toBe('aviso');
+    expect(incidencia(plan('2027-06-05', null))).toBeUndefined();
   });
 
   it('no se pueden superar los 6 días de asuntos propios', () => {

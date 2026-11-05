@@ -41,10 +41,11 @@ En el Excel las validaciones son de tipo «fecha entre». En la web, el pincel y
   - `AN8`: error si `AN7 + 12 > AN8` (modalidad 20+5+5).
   - `AN9`: error si `|AO8 − AN9| ≤ 7` (modalidad 10+10+5+5).
   - 💡 La web lo aplica igual para las dos modalidades: días entre el fin del primer bloque de 5 y el inicio del segundo (en orden de fechas) ≥ 7.
-- **Sábado en el segundo bloque de 5** ⚠️: el changelog (VN1.2) dice «se controla que el segundo periodo de 5 días tenga un sábado». En el Excel solo aparece como rótulo «(con Sáb)» en la **tercera fila** de bloques, sin formato condicional que lo compruebe.
+- **Sábado en uno de los bloques de 5** ✅ (III CEV según el resumen de UGT de 11/2026: «siempre que un período incluya un sábado»). La web lo aplica así: error si los dos bloques de 5 están puestos y ninguno incluye sábado, y aviso si solo hay uno, sin sábado.
+  - Historia: el changelog del Excel (VN1.2) dice «se controla que el segundo periodo de 5 días tenga un sábado». En el Excel solo aparece como rótulo «(con Sáb)» en la **tercera fila** de bloques, sin formato condicional que lo compruebe.
   - En 20+5+5 la tercera fila es el segundo bloque de 5, así que coincide.
   - En 10+10+5+5 la tercera fila es el **primer** bloque de 5. Ahí no coincide con el changelog.
-  - 💡 La web sigue el changelog: el **segundo bloque de 5 días** (el cuarto bloque en 10+10+5+5) tiene que incluir un sábado. Se muestra marcado como «pendiente de verificar».
+  - Hasta 11/2026 la web seguía ese changelog (el **segundo** bloque de 5 con sábado). Se ha cambiado por la regla del convenio, que admite que el sábado esté en cualquiera de los dos.
 
 ## 3. Días sueltos (en la web: remanente de vacaciones + asuntos propios)
 
