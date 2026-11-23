@@ -225,8 +225,8 @@
     },
     "alicante": {
       "ccaa": "VC",
-      "verificar": true,
-      "fuente": "Pleno 30/07/2026 (Alicante Plaza); pendiente del DOGV",
+      "verificar": false,
+      "fuente": "BOP de Alicante nº 210 de 04/11/2026 (anuncio 8352)",
       "dias": [
         {"fecha": "2027-04-08", "nombre": "Santa Faz"},
         {"fecha": "2027-06-24", "nombre": "San Juan (Hogueras)"}
@@ -306,8 +306,8 @@
     },
     "castellon-de-la-plana": {
       "ccaa": "VC",
-      "verificar": true,
-      "fuente": "Pleno municipal (El Periòdic 16/07/2026); pendiente del DOGV",
+      "verificar": false,
+      "fuente": "BOP de Castellón nº 136 de 10/11/2026 (anuncio 04772-2026)",
       "dias": [
         {"fecha": "2027-03-01", "nombre": "Lunes de la Magdalena"},
         {"fecha": "2027-06-29", "nombre": "San Pedro"}
@@ -315,8 +315,8 @@
     },
     "ciudad-real": {
       "ccaa": "CM",
-      "verificar": true,
-      "fuente": "Pleno municipal (MiCiudadReal.es 29/07/2026); pendiente del BOP",
+      "verificar": false,
+      "fuente": "BOP de Ciudad Real nº 202 de 20/10/2026 (anuncio 3389)",
       "dias": [
         {"fecha": "2027-05-17", "nombre": "Romería de Alarcos"},
         {"fecha": "2027-07-31", "nombre": "Pandorga (sábado)"}
@@ -333,8 +333,8 @@
     },
     "cuenca": {
       "ccaa": "CM",
-      "verificar": true,
-      "fuente": "Pleno 26/10/2026 (Encienda Cuenca); pendiente del BOP, podría cambiar",
+      "verificar": false,
+      "fuente": "BOP de Cuenca nº 130 de 13/11/2026",
       "dias": [
         {"fecha": "2027-06-01", "nombre": "Virgen de la Luz"},
         {"fecha": "2027-09-21", "nombre": "San Mateo"}
@@ -360,8 +360,8 @@
     },
     "guadalajara": {
       "ccaa": "CM",
-      "verificar": true,
-      "fuente": "Ayuntamiento de Guadalajara, Pleno 30/10/2026; pendiente del BOP",
+      "verificar": false,
+      "fuente": "BOP de Guadalajara nº 221 de 18/11/2026 (BOP-GU-2026-3030)",
       "dias": [
         {"fecha": "2027-09-08", "nombre": "Virgen de la Antigua"},
         {"fecha": "2027-09-17", "nombre": "Ferias y Fiestas"}
@@ -379,8 +379,7 @@
     "huesca": {
       "ccaa": "AR",
       "verificar": true,
-      "fuente": "Solo agregadores web (fechas habituales); pendiente del BOA",
-      "aviso": "Los festivos locales de Huesca son las fechas habituales (San Vicente y San Lorenzo): aún no hay acuerdo municipal ni boletín que los confirme.",
+      "fuente": "Pleno del Ayuntamiento de Huesca (El Diario de Huesca, 24/09/2026); pendiente del BOA",
       "dias": [
         {"fecha": "2027-01-22", "nombre": "San Vicente"},
         {"fecha": "2027-08-10", "nombre": "San Lorenzo"}
@@ -554,11 +553,11 @@
     },
     "santander": {
       "ccaa": "CB",
-      "verificar": true,
-      "fuente": "Ayuntamiento de Santander (Pleno 30/07/2026); pendiente del BOC",
+      "verificar": false,
+      "fuente": "BOC nº 224 de 20/11/2026 (CVE-2026-9104)",
       "dias": [
         {"fecha": "2027-05-17", "nombre": "Virgen del Mar"},
-        {"fecha": "2027-08-30", "nombre": "Santos Mártires"}
+        {"fecha": "2027-08-30", "nombre": "Santos Mártires Emeterio y Celedonio"}
       ]
     },
     "segovia": {
@@ -606,8 +605,8 @@
     },
     "toledo": {
       "ccaa": "CM",
-      "verificar": true,
-      "fuente": "Junta de Gobierno Local 15/07/2026 (CMM, ENCLM); pendiente del BOP",
+      "verificar": false,
+      "fuente": "BOP de Toledo nº 203 de 22/10/2026 (inserción 4840)",
       "dias": [
         {"fecha": "2027-03-19", "nombre": "San José (traslado de San Ildefonso)"},
         {"fecha": "2027-03-29", "nombre": "Lunes de Pascua"}
@@ -615,8 +614,8 @@
     },
     "valencia": {
       "ccaa": "VC",
-      "verificar": true,
-      "fuente": "Ayuntamiento de València, Pleno de julio 2026; pendiente del DOGV",
+      "verificar": false,
+      "fuente": "BOP de Valencia nº 224 de 20/11/2026 (anuncio 2026/14547)",
       "dias": [
         {"fecha": "2027-01-22", "nombre": "San Vicente Mártir"},
         {"fecha": "2027-04-05", "nombre": "San Vicente Ferrer"}
