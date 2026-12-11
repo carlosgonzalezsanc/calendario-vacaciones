@@ -95,10 +95,8 @@ Los datos viven en `data/festivos/2027.json` (ver el fichero). Estado de verific
 |---|---|---|
 | Nacionales y autonómicos de las 17 comunidades (con insulares de Canarias) | ✅ | Resolución de 8/10/2026, BOE-A-2026-21254 (BOE 13/10/2026). En Canarias, el 30 de mayo cae en domingo y no es festivo laboral |
 | 24 y 31 de diciembre | ✅ | Art. 88 de la prórroga del CEV |
-| Locales de 41 localidades | ✅ | Boletín oficial: BOJA, BORM, DOE, BOP de Castilla y León, de Castilla-La Mancha (Toledo, Ciudad Real, Cuenca, Guadalajara) y de la Comunitat Valenciana (Alicante, Castellón, Valencia), BOIB, DOG, BOPA, BOB, BOG, BOTHA, BOC (Canarias), BOC (Cantabria) y BOR. Revisado el 23/11/2026 |
-| Locales de 8 localidades | ⚠️ | Acuerdo municipal, a falta del boletín: Madrid (BOCM previsto en diciembre), Barcelona, Girona y Lleida (DOGC previsto en diciembre), Huesca, Teruel, Zaragoza (BOA) y Pamplona (BON) |
-| Albacete local | ⚠️ | Solo el 8/9; falta el segundo festivo (aviso en la web) |
-| Tarragona local | ⚠️ | Sin publicar; no se muestra ninguno (aviso en la web) |
+| Locales de 46 localidades | ✅ | Boletín oficial: BOJA, BORM, DOE, BOP de Castilla y León, de Castilla-La Mancha (Albacete, Toledo, Ciudad Real, Cuenca, Guadalajara) y de la Comunitat Valenciana (Alicante, Castellón, Valencia), BOA (Huesca, Teruel, Zaragoza), BON (Pamplona), BOIB, DOG, BOPA, BOB, BOG, BOTHA, BOC (Canarias), BOC (Cantabria) y BOR. Revisado el 11/12/2026 |
+| Locales de 5 localidades | ⚠️ | Acuerdo municipal, a falta del boletín: Madrid (BOCM, aún no publicado a 11/12/2026) y Barcelona, Girona, Lleida y Tarragona (orden del DOGC, aún no publicada a 11/12/2026) |
 | 1 y 6 de enero de 2028 | ⚠️ | El calendario de 2028 aún no está publicado |
 
 La fuente de cada localidad está en el campo `fuente` de `data/festivos/2027.json`. Si una localidad no tiene sus festivos locales completos, se le pone un `aviso`, que la web muestra en la cabecera.

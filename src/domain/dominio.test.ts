@@ -18,12 +18,10 @@ const ctx = { anio: ANIO, festivos: madrid };
 
 describe('festivosDe', () => {
   // 9 nacionales + 2 de convenio + 3 autonómicos + 2 locales + 1/1 y 6/1 de 2028 = 18.
-  // Canarias tiene 2 autonómicos + 1 insular. Sin festivos locales confirmados: Tarragona (0) y Albacete (1).
-  const distintos: Record<string, number> = { tarragona: 16, albacete: 17 };
-
+  // Canarias tiene 2 autonómicos + 1 insular.
   it.each(LOCALIDADES.map((l) => l.id))('%s: número total de festivos y sin duplicados', (id) => {
     const lista = festivosDe(localidadPorId(id), ANIO, FESTIVOS);
-    expect(lista).toHaveLength(distintos[id] ?? 18);
+    expect(lista).toHaveLength(18);
     expect(new Set(lista.map((f) => f.fecha)).size).toBe(lista.length);
   });
 
